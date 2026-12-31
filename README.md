@@ -1,2 +1,13 @@
-# zix-nt
-Zix NT - Windows programs on Android (Hebrew build). APK downloads and update files.
+# Zix NT
+
+אפליקציית אנדרואיד שמאפשרת להריץ תוכנות Windows על אנדרואיד - גרסה בעברית.
+הקובץ להתקנה נמצא בלשונית **Releases**. מי שכבר התקין גרסה קודמת מתקין ישר מעל, בלי למחוק כלום.
+
+## מקור הקוד / Source
+
+הקוד המלא של כל גרסה מצורף לגרסה המתאימה בשם `zix-nt-<version>-source.zip` וגם נמצא במאגר הזה.
+מבוסס על PocketNT של everettjf, ברישיון GNU GPL v3.0 - ראו LICENSE בתוך ארכיון הקוד.
+
+## עדכונים / Updates
+
+האפליקציה בודקת גרסה חדשה מול רשומה קטנה, ומורידה את הגרסה החדשה מקובצי ה-Release.
